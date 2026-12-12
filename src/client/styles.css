@@ -1,0 +1,58 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+  color: #1c1f23;
+}
+.hint {
+  color: #4a5360;
+}
+.gradebook-scroll {
+  overflow: auto;
+  max-height: 60vh;
+  border: 1px solid #c9d1d9;
+}
+.gradebook {
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.gradebook th,
+.gradebook td {
+  border: 1px solid #e1e4e8;
+  padding: 0.2rem 0.5rem;
+  text-align: right;
+  white-space: nowrap;
+}
+.gradebook thead th {
+  position: sticky;
+  top: 0;
+  background: #f6f8fa;
+}
+.gradebook tbody th {
+  position: sticky;
+  left: 0;
+  background: #f6f8fa;
+  text-align: left;
+}
+.gradebook td:focus {
+  outline: 2px solid #0b5fff;
+  outline-offset: -2px;
+}
+.dropped {
+  color: #8a1c1c;
+  background: #fdecea;
+}
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #0b5fff;
+  cursor: pointer;
+  font: inherit;
+}
+aside {
+  margin-top: 1rem;
+}
+form label {
+  display: inline-block;
+  margin-right: 1rem;
+}
